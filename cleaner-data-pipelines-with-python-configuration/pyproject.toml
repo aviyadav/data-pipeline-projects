@@ -1,0 +1,13 @@
+[project]
+name = "cleaner-data-pipelines-with-python-configuration"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=2.0.1",
+    "pandas>=3.1.1",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "pysqlite3>=0.6.2",
+]
